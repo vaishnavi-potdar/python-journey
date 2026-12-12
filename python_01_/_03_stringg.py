@@ -13,4 +13,4 @@ print(name.find("is"))  # index => position
 print(name.replace("v","p")) 
 
 # check for presence 
-print('s' in name) 
+print('s' in name)  # 'in' is a keyword that is reserved value in python we cannot use it as a variable 
