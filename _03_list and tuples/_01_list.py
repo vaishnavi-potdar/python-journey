@@ -1,4 +1,4 @@
-friends = ["aryan", "mayuresh" ,"anup" ,"makrand" ,"fahad", 4046 , 8.5 , False  ] # it stores the same type of data
+friends = ["aryan", "mayuresh" ,"anup" ,"makrand" ,"fahad", 4046 , 28.0 , False  ] # it stores the same type of data
 
 print(friends[0])
 
