@@ -18,7 +18,7 @@ for i in range (10):
 print("pass statement ")
 l = [2,3,4]
 for item in l:
-  
+  pass    # when we wants to skip this process for now then we use pass
    
     
    
