@@ -3,8 +3,9 @@
  -1 for water
  0 for gun
 """
+import random
 
-computer = -1
+computer = random.choice([-1,0,1])
 youstr = input("enter your choice : ")
 youDict = {"s" : 1, "w" : -1, "g" : 0}
 reversedict = {1:"snake", -1:"water", 0:"gun"}
